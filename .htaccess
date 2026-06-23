@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Keep existing files/directories accessible
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Pretty routes to page parameter
+RewriteRule ^$ index.php [L,QSA]
+RewriteRule ^(about|services|gallery|contact)/?$ index.php?page=$1 [L,QSA]

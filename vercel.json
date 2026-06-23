@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "sinav/index.php",
+      "use": "vercel-php@0.6.0",
+      "config": {
+        "includeFiles": [
+          "sinav/pages/**",
+          "sinav/data/**",
+          "sinav/assets/**"
+        ]
+      }
+    },
+    {
+      "src": "sinav/assets/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/assets/(.*)",
+      "dest": "/sinav/assets/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/sinav/index.php"
+    }
+  ]
+}

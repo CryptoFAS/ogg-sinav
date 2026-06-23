@@ -1,0 +1,1015 @@
+{
+  "topics": [
+    {
+      "id": "hukuk",
+      "name": "Hukuki Bilgiler",
+      "description": "5188 sayılı Kanun, TCK, PVSK ve ilgili mevzuat",
+      "color": "#1e3a5f",
+      "icon": "⚖️",
+      "weight": 30
+    },
+    {
+      "id": "ilkyardim",
+      "name": "İlk Yardım",
+      "description": "Temel ilk yardım uygulamaları ve acil müdahale",
+      "color": "#c0392b",
+      "icon": "🏥",
+      "weight": 10
+    },
+    {
+      "id": "yangin",
+      "name": "Yangın Bilgisi",
+      "description": "Yangın önleme, söndürme ve tahliye prosedürleri",
+      "color": "#e67e22",
+      "icon": "🔥",
+      "weight": 10
+    },
+    {
+      "id": "trafik",
+      "name": "Trafik ve Çevre Bilgisi",
+      "description": "Karayolları trafik kuralları ve çevre düzeni",
+      "color": "#27ae60",
+      "icon": "🚦",
+      "weight": 10
+    },
+    {
+      "id": "silah",
+      "name": "Silah Bilgisi",
+      "description": "Ateşli silahlar, taşıma kuralları ve güvenli kullanım",
+      "color": "#7f8c8d",
+      "icon": "🔫",
+      "weight": 10
+    },
+    {
+      "id": "koruma",
+      "name": "Koruma ve Güvenlik",
+      "description": "Güvenlik hizmetleri, koruma teknikleri ve protokoller",
+      "color": "#2c3e50",
+      "icon": "🛡️",
+      "weight": 20
+    },
+    {
+      "id": "iletisim",
+      "name": "İletişim ve Alarm Sistemleri",
+      "description": "Telsiz haberleşme, alarm ve güvenlik sistemleri",
+      "color": "#8e44ad",
+      "icon": "📡",
+      "weight": 5
+    },
+    {
+      "id": "psikoloji",
+      "name": "Davranış Bilimleri",
+      "description": "Kriz yönetimi, kalabalık kontrolü ve psikoloji",
+      "color": "#16a085",
+      "icon": "🧠",
+      "weight": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'a göre özel güvenlik görevlisi olabilmek için asgari yaş kaçtır?",
+      "options": ["16", "18", "20", "21"],
+      "answer": 1,
+      "explanation": "5188 sayılı Kanun'a göre özel güvenlik görevlisi olabilmek için en az 18 yaşında olmak gerekmektedir."
+    },
+    {
+      "id": 2,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi kimlik kartının geçerlilik süresi kaç yıldır?",
+      "options": ["2 yıl", "3 yıl", "5 yıl", "10 yıl"],
+      "answer": 2,
+      "explanation": "Özel güvenlik kimlik kartları 5 yıl süreyle geçerlidir. Süre sonunda yenilenmesi gerekir."
+    },
+    {
+      "id": 3,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "5188 sayılı Kanun'a göre özel güvenlik şirketleri hangi bakanlıktan izin alır?",
+      "options": ["Adalet Bakanlığı", "İçişleri Bakanlığı", "Çalışma Bakanlığı", "Ticaret Bakanlığı"],
+      "answer": 1,
+      "explanation": "Özel güvenlik şirketleri, İçişleri Bakanlığı'ndan faaliyet izni alarak kurulabilir."
+    },
+    {
+      "id": 4,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisi görev alanı dışında silah taşıyabilmek için ne gereklidir?",
+      "options": ["Amirden izin", "Valilik izni", "Mahkeme kararı", "Silah ruhsatı"],
+      "answer": 3,
+      "explanation": "Görev alanı dışında silah taşımak için ayrı bir silah taşıma ruhsatı gerekmektedir."
+    },
+    {
+      "id": 5,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi, yakaladığı kişiyi en geç ne kadar sürede yetkili makamlara teslim etmek zorundadır?",
+      "options": ["30 dakika", "1 saat", "2 saat", "24 saat"],
+      "answer": 1,
+      "explanation": "Yakalanan kişi en geç 1 saat içinde genel kolluk kuvvetlerine teslim edilmelidir."
+    },
+    {
+      "id": 6,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "TCK'ya göre 'meşru müdafaa' için hangi şart aranmaz?",
+      "options": ["Saldırının haksız olması", "Saldırının devam ediyor olması", "Saldırının önceden planlanmış olması", "Savunmanın orantılı olması"],
+      "answer": 2,
+      "explanation": "Meşru müdafaada saldırının önceden planlanmış olması şartı aranmaz; önemli olan anlık tehdidin varlığıdır."
+    },
+    {
+      "id": 7,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "Özel güvenlik görevlisinin silah kullanma yetkisi hangi kanunda düzenlenmiştir?",
+      "options": ["2911 sayılı Kanun", "5188 sayılı Kanun", "2559 sayılı PVSK", "6458 sayılı Kanun"],
+      "answer": 1,
+      "explanation": "Özel güvenlik görevlisinin silah kullanma yetkisi 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun'da düzenlenmiştir."
+    },
+    {
+      "id": 8,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik eğitimi temel kurs kaç saattir?",
+      "options": ["80 saat", "120 saat", "160 saat", "200 saat"],
+      "answer": 2,
+      "explanation": "Özel güvenlik temel eğitim kursu 120 saattir."
+    },
+    {
+      "id": 9,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisinin üst aramasında hangi alet kullanılabilir?",
+      "options": ["El dedektörü", "X-ray cihazı", "Her ikisi", "Sadece elle arama yapılabilir"],
+      "answer": 2,
+      "explanation": "Üst aramasında hem el dedektörü hem de X-ray cihazları kullanılabilir."
+    },
+    {
+      "id": 10,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "5188 sayılı Kanun'a aykırı davranan özel güvenlik görevlisi için idari para cezası hangi makam tarafından verilir?",
+      "options": ["Savcılık", "Mahkeme", "Valilik", "Emniyet Müdürlüğü"],
+      "answer": 2,
+      "explanation": "İdari para cezası valilik tarafından verilmektedir."
+    },
+    {
+      "id": 11,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisi hangi durumlarda zor kullanabilir?",
+      "options": ["Her durumda", "Sadece tehdit halinde", "Direniş ve saldırı halinde", "Amirin emriyle"],
+      "answer": 2,
+      "explanation": "Özel güvenlik görevlisi yalnızca görevli olduğu kişi ya da yere yönelik direniş veya saldırı durumunda zor kullanabilir."
+    },
+    {
+      "id": 12,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik izin belgesi olmadan faaliyet gösteren kişi hakkında hangi işlem yapılır?",
+      "options": ["Uyarı verilir", "Para cezası kesilir", "Hapis cezasına çarptırılır", "Faaliyet durdurulur ve para cezası"],
+      "answer": 3,
+      "explanation": "İzinsiz faaliyet halinde faaliyetin durdurulması ve idari para cezası uygulanır."
+    },
+    {
+      "id": 13,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "PVSK (Polis Vazife ve Salahiyet Kanunu) kaç sayılıdır?",
+      "options": ["2559", "5188", "2911", "6458"],
+      "answer": 0,
+      "explanation": "Polis Vazife ve Salahiyet Kanunu 2559 sayılı kanundur."
+    },
+    {
+      "id": 14,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi hangi suçları önlemek amacıyla kişileri durdurabilir?",
+      "options": ["Tüm suçlar", "Sadece şiddet suçları", "Görev alanındaki suçlar", "Terör suçları"],
+      "answer": 2,
+      "explanation": "Özel güvenlik görevlisi yalnızca kendi görev alanında işlenen veya işlenmek üzere olan suçlara karşı durdurup sorgulama yapabilir."
+    },
+    {
+      "id": 15,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisinin üniforma ve kimlik kartı taşıması hangi kanunla zorunlu tutulmuştur?",
+      "options": ["TCK", "5188 sayılı Kanun", "İş Kanunu", "PVSK"],
+      "answer": 1,
+      "explanation": "5188 sayılı Kanun, özel güvenlik görevlisinin görev sırasında üniforma ve kimlik kartı taşımasını zorunlu kılar."
+    },
+    {
+      "id": 16,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi suçüstü yakaladığı kişiye kelepçe takabilir mi?",
+      "options": ["Hayır, bu sadece polise aittir", "Evet, her durumda", "Evet, ancak gerekli hallerde", "Sadece amirin emriyle"],
+      "answer": 2,
+      "explanation": "Özel güvenlik görevlisi suçüstü yakalama durumunda kaçma, kendine veya başkasına zarar verme ihtimali varsa kelepçe kullanabilir."
+    },
+    {
+      "id": 17,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "Özel güvenlik şirketlerinin kuruluş iznini düzenleyen yönetmelik hangi tarihte yürürlüğe girmiştir?",
+      "options": ["2004", "2005", "2006", "2008"],
+      "answer": 1,
+      "explanation": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik 2005 yılında yürürlüğe girmiştir."
+    },
+    {
+      "id": 18,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Türk Ceza Kanunu'na göre 'zorunluluk hali' nedir?",
+      "options": ["Saldırıya karşı savunma", "Kendini veya başkasını tehlikeden kurtarmak için zorunlu eylem", "Amirin emrini yerine getirme", "Kamu düzenini koruma"],
+      "answer": 1,
+      "explanation": "Zorunluluk hali (ıztırar hali), kendisinin veya başkasının tehlikeden kurtarılması için başka çare bulunmaması durumunda zararlı eylemde bulunmaktır."
+    },
+    {
+      "id": 19,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisi görev bölgesinde alkollü içki içebilir mi?",
+      "options": ["Evet", "Hayır, kesinlikle yasaktır", "Mesai dışında içebilir", "Amirilerin onayıyla içebilir"],
+      "answer": 1,
+      "explanation": "Özel güvenlik görevlisi görev sırasında alkollü içki içemez; bu durum disiplin suçu teşkil eder."
+    },
+    {
+      "id": 20,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi grev yapan işçileri durdurabilir mi?",
+      "options": ["Evet, her zaman", "Hayır, grev anayasal haktır", "Sadece şiddet varsa", "İşverenin talebiyle"],
+      "answer": 1,
+      "explanation": "Grev anayasal bir hak olduğundan, özel güvenlik görevlisi yasal grev yapan işçilere müdahale edemez."
+    },
+    {
+      "id": 21,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "5188 sayılı Kanun'a göre silah taşıma izni kaç yılda bir yenilenir?",
+      "options": ["1 yıl", "2 yıl", "3 yıl", "5 yıl"],
+      "answer": 3,
+      "explanation": "Özel güvenlik personelinin silah taşıma izni 5 yılda bir yenilenir."
+    },
+    {
+      "id": 22,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi, üst araması yaparken aynı cinsiyetten kişi kullanmak zorunda mıdır?",
+      "options": ["Hayır, zorunluluk yok", "Evet, zorunludur", "Sadece bayan arama için", "Sadece erkek arama için"],
+      "answer": 1,
+      "explanation": "Üst araması aynı cinsiyetten özel güvenlik görevlisi tarafından yapılmak zorundadır."
+    },
+    {
+      "id": 23,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik izin belgesi hangi kurumdan alınır?",
+      "options": ["Cumhurbaşkanlığı", "Valilik", "Belediye", "Emniyet Genel Müdürlüğü"],
+      "answer": 1,
+      "explanation": "Özel güvenlik izin belgesi ilgili ilin valiliğinden alınmaktadır."
+    },
+    {
+      "id": 24,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Bir özel güvenlik görevlisi, görevini kötüye kullanırsa hangi kanun kapsamında yargılanır?",
+      "options": ["Sadece İş Kanunu", "Sadece 5188 sayılı Kanun", "TCK ve 5188 sayılı Kanun", "PVSK"],
+      "answer": 2,
+      "explanation": "Görevi kötüye kullanma durumunda hem 5188 sayılı Kanun hem de Türk Ceza Kanunu kapsamında yargılama yapılır."
+    },
+    {
+      "id": 25,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "Özel güvenlik şirketlerinin Türkiye genelinde kaç ilde faaliyet göstermesi için ayrı izin alması gerekir?",
+      "options": ["Her il için ayrı izin gerekir", "Merkezi izin tüm iller için geçerlidir", "5 ilden fazlası için merkezi izin gerekir", "Bölge bazlı izin sistemi uygulanır"],
+      "answer": 0,
+      "explanation": "Özel güvenlik şirketleri, faaliyet göstermek istedikleri her il için ayrı izin belgesi almak zorundadır."
+    },
+    {
+      "id": 26,
+      "topic": "ilkyardim",
+      "difficulty": "kolay",
+      "question": "Temel yaşam desteğinde göğüs kompresyonu ile yapay solunum oranı nedir?",
+      "options": ["15:2", "30:2", "20:2", "10:1"],
+      "answer": 1,
+      "explanation": "Güncel kılavuzlara göre temel yaşam desteğinde 30 göğüs kompresyonu ardından 2 yapay solunum uygulanır."
+    },
+    {
+      "id": 27,
+      "topic": "ilkyardim",
+      "difficulty": "orta",
+      "question": "Bir kişide şok belirtileri görüldüğünde hangi pozisyon verilir?",
+      "options": ["Oturur pozisyon", "Baş yüksek pozisyon", "Bacakları yukarıda yatay pozisyon", "Yan yatış pozisyonu"],
+      "answer": 2,
+      "explanation": "Şok durumunda kişi yatırılır, bilinci açıksa bacakları 30-45 cm yukarı kaldırılır (şok pozisyonu). Baş ve omurga yaralanması şüphesi yoksa uygulanır."
+    },
+    {
+      "id": 28,
+      "topic": "ilkyardim",
+      "difficulty": "orta",
+      "question": "Yanık yarasında yapılmaması gereken uygulama hangisidir?",
+      "options": ["Soğuk su uygulamak", "Yara üzerine diş macunu sürmek", "Temiz örtü ile kapatmak", "Tıbbi yardım istemek"],
+      "answer": 1,
+      "explanation": "Yanık yarasına diş macunu, krem, yağ gibi maddeler sürülmemeli; yara 15-20 dakika soğuk su ile yıkanmalıdır."
+    },
+    {
+      "id": 29,
+      "topic": "ilkyardim",
+      "difficulty": "zor",
+      "question": "Heimlich manevrası hangi durumda uygulanır?",
+      "options": ["Kalp krizi", "Boğulma (hava yolu tıkanması)", "Bayılma", "Kanama"],
+      "answer": 1,
+      "explanation": "Heimlich manevrası, hava yoluna yabancı cisim kaçması sonucu oluşan tıkanma durumunda uygulanır."
+    },
+    {
+      "id": 30,
+      "topic": "ilkyardim",
+      "difficulty": "kolay",
+      "question": "Bir kişi bilincini kaybettiğinde ilk yapılacak şey nedir?",
+      "options": ["Hemen yapay solunum yapmak", "Güvenli ortamı sağlamak ve 112'yi aramak", "Yüzüne su çarpmak", "Ağzına şeker vermek"],
+      "answer": 1,
+      "explanation": "Bilinç kaybında önce ortamın güvenliği sağlanır, 112 aranır, ardından yaşam belirtileri kontrol edilir."
+    },
+    {
+      "id": 31,
+      "topic": "ilkyardim",
+      "difficulty": "orta",
+      "question": "Kırık şüphesinde hangi ilk yardım uygulanır?",
+      "options": ["Kırık bölgeye masaj yapmak", "Kırık bölgeyi hareket ettirmemek ve tespit etmek", "Kırık kemiği düzeltmeye çalışmak", "Sıcak kompres uygulamak"],
+      "answer": 1,
+      "explanation": "Kırık şüphesinde bölge hareket ettirilmez, atel ile tespit edilir ve tıbbi yardım beklenir."
+    },
+    {
+      "id": 32,
+      "topic": "ilkyardim",
+      "difficulty": "orta",
+      "question": "Bir kişide kalp krizi belirtileri görüldüğünde ilk yapılacak şey nedir?",
+      "options": ["Su içirmek", "112'yi aramak ve ağrıyı azaltmak için aspirin vermek", "Egzersiz yaptırmak", "Soğuk duş aldırmak"],
+      "answer": 1,
+      "explanation": "Kalp krizi şüphesinde 112 aranır, kişi rahat bir pozisyona alınır, kontraendikasyon yoksa aspirin verilebilir."
+    },
+    {
+      "id": 33,
+      "topic": "ilkyardim",
+      "difficulty": "zor",
+      "question": "Venöz kanama ile arteriyel kanama arasındaki temel fark nedir?",
+      "options": ["Venöz kanama daha hızlıdır", "Arteriyel kanama fışkırır ve parlak kırmızıdır", "İkisi aynıdır", "Arteriyel kanama koyu renklidir"],
+      "answer": 1,
+      "explanation": "Arteriyel kanama kalp atışıyla birlikte fışkırır ve parlak kırmızı renktedir. Venöz kanama koyu kırmızı ve süreklidir."
+    },
+    {
+      "id": 34,
+      "topic": "ilkyardim",
+      "difficulty": "kolay",
+      "question": "Turnike (sargı bezi) uygulamasında nelere dikkat edilmelidir?",
+      "options": ["Ne kadar dar olursa o kadar iyidir", "Uygulama zamanı not edilmeli ve 30 dakikada bir gevşetilmeli", "Direkt yara üzerine baskı uygulanmalı", "Sürekli bırakılmamalı"],
+      "answer": 1,
+      "explanation": "Turnike uygulandığında tam saati not edilmeli, 30 dakikada bir kısa süre gevşetilmeli ve en kısa sürede tıbbi yardım alınmalıdır."
+    },
+    {
+      "id": 35,
+      "topic": "ilkyardim",
+      "difficulty": "orta",
+      "question": "Epilepsi (sara) nöbeti geçiren kişiye ilk yardımda ne yapılmamalıdır?",
+      "options": ["Çevresindeki keskin nesneleri uzaklaştırmak", "Ağzını açık tutmaya çalışmak", "Yan yatırarak hava yolunu açık tutmak", "Nöbet süresini takip etmek"],
+      "answer": 1,
+      "explanation": "Nöbet sırasında kişinin ağzına parmak veya herhangi bir şey sokulmamalıdır; bu hem hastaya hem de yardım edene zarar verir."
+    },
+    {
+      "id": 36,
+      "topic": "yangin",
+      "difficulty": "kolay",
+      "question": "Yangının çıkması için gereken üç temel unsur nedir?",
+      "options": ["Oksijen, yakıt, ısı", "Duman, alev, ısı", "Oksijen, duman, yakıt", "Alev, kıvılcım, yakıt"],
+      "answer": 0,
+      "explanation": "Yangın üçgeni: yanıcı madde (yakıt), oksijen ve tutuşma sıcaklığı (ısı). Bu üçünden birini ortadan kaldırmak yangını söndürür."
+    },
+    {
+      "id": 37,
+      "topic": "yangin",
+      "difficulty": "orta",
+      "question": "A sınıfı yangın nedir?",
+      "options": ["Sıvı yanıcı maddeler", "Katı organik madde yangınları", "Gaz yangınları", "Metal yangınları"],
+      "answer": 1,
+      "explanation": "A sınıfı yangınlar; odun, kağıt, kumaş gibi katı organik madde yangınlarıdır. Su ile söndürülebilir."
+    },
+    {
+      "id": 38,
+      "topic": "yangin",
+      "difficulty": "orta",
+      "question": "Elektrik yangınlarında (E sınıfı) hangi yangın söndürücü kullanılmaz?",
+      "options": ["Karbondioksit (CO2)", "Kuru kimyevi toz", "Su", "Halon"],
+      "answer": 2,
+      "explanation": "Elektrik yangınlarında su iletken olduğundan elektrik çarpması tehlikesi oluşturur. Su kesinlikle kullanılmaz."
+    },
+    {
+      "id": 39,
+      "topic": "yangin",
+      "difficulty": "zor",
+      "question": "Mutfak ve yemekhanelerde yağ yangınları hangi sınıfa girer?",
+      "options": ["A sınıfı", "B sınıfı", "F sınıfı", "E sınıfı"],
+      "answer": 2,
+      "explanation": "Bitkisel veya hayvansal yağların yanmasıyla oluşan yangınlar F sınıfı yangındır. Özel söndürücü gerektirir."
+    },
+    {
+      "id": 40,
+      "topic": "yangin",
+      "difficulty": "kolay",
+      "question": "Yangın anında asansör kullanılabilir mi?",
+      "options": ["Evet, daha hızlıdır", "Hayır, kesinlikle kullanılmamalıdır", "Sadece itfaiye personeli kullanabilir", "Küçük yangınlarda kullanılabilir"],
+      "answer": 1,
+      "explanation": "Yangın anında asansör kesinlikle kullanılmamalıdır. Elektrik kesintisi, duman veya sıcaktan dolayı asansörde mahsur kalınabilir."
+    },
+    {
+      "id": 41,
+      "topic": "yangin",
+      "difficulty": "orta",
+      "question": "Tahliye sırasında duman altında hareket ederken doğru davranış nedir?",
+      "options": ["Dik durarak hızla koşmak", "Eğilerek veya emekleyerek ilerlemek", "Pencereden atlayarak kaçmak", "Yerinizde beklemek"],
+      "answer": 1,
+      "explanation": "Duman zehirli gazlar içerir ve yoğunluğu tavanda yüksektir. Yerde oksijen daha fazladır, bu nedenle eğilerek ilerlenmeli."
+    },
+    {
+      "id": 42,
+      "topic": "yangin",
+      "difficulty": "orta",
+      "question": "Yangın söndürücünün kullanımında PASS tekniği nedir?",
+      "options": ["Pinle kilidi aç, Ateşle, Bastır, Süpür", "Pinle kilidi aç, Ateş tarafına dön, Söndürücüyü Sıkıştır, Süpür", "Hızlı koş, Söndürücüyü al, Söndür, Git", "Güvende ol, Alarm ver, Söndür, Sığın"],
+      "answer": 1,
+      "explanation": "PASS: P-Pin çek (kilit pimi çıkar), A-Aim (ateş tabanına yönel), S-Squeeze (mandalı sıkıştır), S-Sweep (yay hareketi yap)."
+    },
+    {
+      "id": 43,
+      "topic": "yangin",
+      "difficulty": "zor",
+      "question": "Kapalı bir odada yangın varsa kapıyı açmadan önce ne yapılmalıdır?",
+      "options": ["Direkt kapıyı açmak", "Kapının kapı kolu ve alt kısmını elle kontrol etmek", "Pencereden çıkmak", "Bağırmak"],
+      "answer": 1,
+      "explanation": "Kapının kapı kolu ve alt kısmı elle kontrol edilir. Sıcaksa kapı açılmamalı, yanmayan tarafta kalınarak yardım beklenmelidir."
+    },
+    {
+      "id": 44,
+      "topic": "yangin",
+      "difficulty": "kolay",
+      "question": "Yangın ihbar numarası kaçtır?",
+      "options": ["110", "112", "155", "156"],
+      "answer": 0,
+      "explanation": "Yangın ihbar numarası 110'dur. 112 ise genel acil yardım numarasıdır."
+    },
+    {
+      "id": 45,
+      "topic": "yangin",
+      "difficulty": "orta",
+      "question": "B sınıfı yangınlarda hangi söndürücü en etkilidir?",
+      "options": ["Su", "Kuru kimyevi toz veya köpük", "Sadece CO2", "Kum"],
+      "answer": 1,
+      "explanation": "B sınıfı (benzin, yağ gibi sıvı yanıcı maddeler) yangınlarda kuru kimyevi toz veya köpük söndürücüler en etkilidir."
+    },
+    {
+      "id": 46,
+      "topic": "trafik",
+      "difficulty": "kolay",
+      "question": "Şehir içinde motorlu taşıtların azami hız sınırı kaç km/saattir?",
+      "options": ["50 km/s", "70 km/s", "90 km/s", "110 km/s"],
+      "answer": 0,
+      "explanation": "Karayolları Trafik Kanunu'na göre şehir içinde motorlu taşıtların azami hız sınırı 50 km/saattir."
+    },
+    {
+      "id": 47,
+      "topic": "trafik",
+      "difficulty": "orta",
+      "question": "Sürücü belgesiz araç kullanmak hangi cezayı gerektirir?",
+      "options": ["Sadece uyarı", "Para cezası ve araç trafikten men", "Hapis cezası", "Ehliyet iptali"],
+      "answer": 1,
+      "explanation": "Sürücü belgesiz araç kullanmak idari para cezası ve aracın trafikten men edilmesini gerektirir."
+    },
+    {
+      "id": 48,
+      "topic": "trafik",
+      "difficulty": "orta",
+      "question": "Emniyet kemeri takmayan sürücü için ne uygulanır?",
+      "options": ["Ehliyet iptali", "İdari para cezası", "Trafikten men", "Uyarı tutanağı"],
+      "answer": 1,
+      "explanation": "Emniyet kemeri takmamak idari para cezası gerektirir."
+    },
+    {
+      "id": 49,
+      "topic": "trafik",
+      "difficulty": "zor",
+      "question": "Kırmızı ışıkta geçiş için kaç ceza puanı uygulanır?",
+      "options": ["5 puan", "10 puan", "15 puan", "20 puan"],
+      "answer": 2,
+      "explanation": "Kırmızı ışık ihlali 15 ceza puanı ile birlikte idari para cezasını gerektirir."
+    },
+    {
+      "id": 50,
+      "topic": "trafik",
+      "difficulty": "kolay",
+      "question": "Yaya geçidinde yaya varken sürücü ne yapmalıdır?",
+      "options": ["Hız kesmeden geçmek", "Klakson çalmak", "Durmak ve yayaya yol vermek", "Işık vermek"],
+      "answer": 2,
+      "explanation": "Yaya geçidine yaklaşan sürücü, geçiş yapan veya yapacak olan yaya için durmalı ve yol vermelidir."
+    },
+    {
+      "id": 51,
+      "topic": "trafik",
+      "difficulty": "orta",
+      "question": "Otoyollarda azami hız sınırı kaçtır?",
+      "options": ["90 km/s", "110 km/s", "120 km/s", "130 km/s"],
+      "answer": 2,
+      "explanation": "Otoyollarda otomobiller için azami hız sınırı 120 km/saattir."
+    },
+    {
+      "id": 52,
+      "topic": "trafik",
+      "difficulty": "orta",
+      "question": "Alkollü araç kullanımında promil sınırı kaçtır?",
+      "options": ["0,25 promil", "0,50 promil", "0,75 promil", "1,00 promil"],
+      "answer": 1,
+      "explanation": "Alkol sınırı 0,50 promildir. Bu değeri aşan sürücüler trafikten men edilir ve ceza alır."
+    },
+    {
+      "id": 53,
+      "topic": "trafik",
+      "difficulty": "zor",
+      "question": "Trafik kazasında kaçma suçu işleyen sürücüye ne uygulanır?",
+      "options": ["Sadece para cezası", "Ehliyet iptali ve para cezası", "Hapis cezası da dahil ağır yaptırımlar", "Uyarı tutanağı"],
+      "answer": 2,
+      "explanation": "Trafik kazasından kaçmak (hit and run) TCK kapsamında değerlendirilerek hapis cezası dahil ağır yaptırımlar uygulanır."
+    },
+    {
+      "id": 54,
+      "topic": "trafik",
+      "difficulty": "kolay",
+      "question": "Araç lastiği patladığında ilk yapılması gereken nedir?",
+      "options": ["Ani frene basmak", "Direksiyonu sıkıca tutarak yavaşça yavaşlamak", "Hemen durdurmak", "Lastiği şişirmek"],
+      "answer": 1,
+      "explanation": "Lastik patlamasında ani fren tehlikelidir. Direksiyon sıkıca tutulmalı, gaz pedeli bırakılmalı ve yavaş yavaş durulmalıdır."
+    },
+    {
+      "id": 55,
+      "topic": "trafik",
+      "difficulty": "orta",
+      "question": "Kavşaklarda öncelik hakkı hangi araçta değildir?",
+      "options": ["Sağdan gelen araç", "Soldan gelen araç", "Kavşağa önce giren araç", "Anayoldan gelen araç"],
+      "answer": 1,
+      "explanation": "Yönetmeliğe göre kavşaklarda sağdan gelen araç ve anayoldan gelen araçların önceliği vardır. Soldan gelen aracın önceliği yoktur."
+    },
+    {
+      "id": 56,
+      "topic": "silah",
+      "difficulty": "kolay",
+      "question": "Ateşli silahta namlu içindeki yivlerin görevi nedir?",
+      "options": ["Silahı hafifletmek", "Mermiyi döndürerek hedefe isabet doğruluğunu artırmak", "Sesi azaltmak", "Ateşleme hızını artırmak"],
+      "answer": 1,
+      "explanation": "Yivler, mermiye spiral hareket kazandırarak istikrarlı uçuş ve hedefe doğru isabet sağlar."
+    },
+    {
+      "id": 57,
+      "topic": "silah",
+      "difficulty": "orta",
+      "question": "Silah temizliğinde hangi madde kullanılır?",
+      "options": ["Su ve sabun", "Silah bakım yağı ve temizlik bezleri", "Benzin", "Aseton"],
+      "answer": 1,
+      "explanation": "Silah temizliği için özel silah bakım yağı ve temizlik malzemeleri kullanılır. Su ve korozif maddeler kullanılmamalıdır."
+    },
+    {
+      "id": 58,
+      "topic": "silah",
+      "difficulty": "orta",
+      "question": "Yarı otomatik tabancada şarjör boşaldığında geri sürgü neden açık kalır?",
+      "options": ["Arıza işaretidir", "Şarjörün bittiğini bildiren güvenlik mekanizması", "Tasarım hatası", "Soğumak için"],
+      "answer": 1,
+      "explanation": "Son mermi atıldıktan sonra geri sürgünün açık kalması, şarjörün boşaldığını gösteren önemli bir güvenlik ve bilgi işlevidir."
+    },
+    {
+      "id": 59,
+      "topic": "silah",
+      "difficulty": "zor",
+      "question": "Silah emniyet mekanizması devrede değilken yapılan ateşlemede oluşan kazada hukuki sorumluluk kime aittir?",
+      "options": ["Silah üreticisine", "Silah sahibine", "Kullanıcıya", "Devlete"],
+      "answer": 2,
+      "explanation": "Emniyet mekanizması kaldırılmış bir silahın yol açtığı kazada hukuki sorumluluk kullanıcıya aittir."
+    },
+    {
+      "id": 60,
+      "topic": "silah",
+      "difficulty": "kolay",
+      "question": "Silah kademesi (ateş etme) ne anlama gelir?",
+      "options": ["Silahı yere bırakmak", "Emniyeti açmak", "Silahı hazır vaziyete getirmek", "Mermileri şarjöre doldurmak"],
+      "answer": 2,
+      "explanation": "Silah kademesi; şarjörün takılı, namluya mermi sürgülenmiş ve emniyet açık olarak silahın ateşlenmeye hazır hâle getirilmesidir."
+    },
+    {
+      "id": 61,
+      "topic": "silah",
+      "difficulty": "orta",
+      "question": "Hangi durumda silah temizliğine başlanmadan önce mutlaka yapılması gereken şey nedir?",
+      "options": ["Şarjörü doldurmak", "Şarjörü çıkarmak ve namluyu kontrol etmek", "Emniyeti açmak", "Silahı parçalara ayırmak"],
+      "answer": 1,
+      "explanation": "Temizliğe başlamadan önce şarjör mutlaka çıkarılmalı ve namluya mermi girilmediği kontrol edilmelidir."
+    },
+    {
+      "id": 62,
+      "topic": "silah",
+      "difficulty": "zor",
+      "question": "9mm para bellum mermisinde 'para bellum' ne anlama gelir?",
+      "options": ["Savaşa hazır ol", "Barış için hazırlan", "9 milimetrelik", "Çift çekimli"],
+      "answer": 1,
+      "explanation": "'Si vis pacem, para bellum' Latince bir atasözüdür: 'Barış istiyorsan savaşa hazırlan.' 9mm silahların bu mermiyle yaygın anılmasının kökeni budur."
+    },
+    {
+      "id": 63,
+      "topic": "silah",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi silahlı tehdit durumunda öncelikle ne yapmalıdır?",
+      "options": ["Hemen silahını çekmek", "Ortamı sakinleştirmeye çalışmak ve destek istemek", "Kaçmak", "Tehditkârı uyarmadan etkisiz hale getirmek"],
+      "answer": 1,
+      "explanation": "Silahlı tehdit durumunda öncelik iletişim yoluyla gerilimi düşürmek ve destek kuvvetleri çağırmaktır. Silah son çaredir."
+    },
+    {
+      "id": 64,
+      "topic": "silah",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisi silahını ne zaman kullanabilir?",
+      "options": ["Her zaman", "Sadece amirleri emredince", "Meşru müdafaa ve zorunluluk hallerinde", "Şüpheli görünce"],
+      "answer": 2,
+      "explanation": "Silah, ancak meşru müdafaa koşulları gerçekleştiğinde veya kanunda belirtilen zorunluluk hallerinde kullanılabilir."
+    },
+    {
+      "id": 65,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "VIP koruma görevinde korunan kişinin etrafında oluşturulan güvenlik halkalarına ne denir?",
+      "options": ["Güvenlik kalkanı", "Güvenlik çemberi", "Koruma zinciri", "Savunma hattı"],
+      "answer": 1,
+      "explanation": "Korunan kişinin etrafındaki iç ve dış güvenlik bölgelerine güvenlik çemberi (güvenlik katmanları) denir."
+    },
+    {
+      "id": 66,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Güvenlik görevinin devredilmesinde hangi bilgiler mutlaka aktarılmalıdır?",
+      "options": ["Sadece vardiya saati", "Olay kayıtları, önemli bilgiler ve görev teslim tutanağı", "Sadece anahtar teslimi", "Kıyafet bilgisi"],
+      "answer": 1,
+      "explanation": "Görev devri sırasında yazılı tutanak, olay kayıtları, önemli gelişmeler ve fiziksel teslim bilgileri paylaşılmalıdır."
+    },
+    {
+      "id": 67,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Kalabalık kontrolünde kullanılan 'soft perimeter' (yumuşak çevre güvenliği) ne anlama gelir?",
+      "options": ["Duvar ve barikat", "Görünür ama geçirgen güvenlik bölgesi", "Gizli güvenlik", "Uzak mesafede koruma"],
+      "answer": 1,
+      "explanation": "Soft perimeter, görünür ancak insanların girip çıkmasına izin veren, kontrollü erişim noktalarına sahip güvenlik çemberidir."
+    },
+    {
+      "id": 68,
+      "topic": "koruma",
+      "difficulty": "zor",
+      "question": "Bomba ihbarında 'güvenli mesafe' hesabında temel faktör nedir?",
+      "options": ["İhbarcının talebi", "Tahmini patlayıcı büyüklüğü ve ortam koşulları", "Bina yüksekliği", "Personel sayısı"],
+      "answer": 1,
+      "explanation": "Güvenli tahliye mesafesi patlayıcının tahmini büyüklüğüne göre belirlenir. Küçük şüpheli paketler için bile minimum 100 metre tavsiye edilir."
+    },
+    {
+      "id": 69,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "Giriş kontrol noktasında şüpheli kişi veya araç tespit edildiğinde ilk yapılacak şey nedir?",
+      "options": ["Silah çekmek", "Giriş noktasını kapatmak ve üst birime bildirmek", "Kişiyi serbest bırakmak", "Tartışmaya girmek"],
+      "answer": 1,
+      "explanation": "Şüpheli durumlarda giriş hemen durdurulur, durum üst birime ve genel kolluğa bildirilir."
+    },
+    {
+      "id": 70,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "CCTV sistemlerinde 'PTZ' kamerası ne anlama gelir?",
+      "options": ["Pil Tasarruflu Zoom", "Pan-Tilt-Zoom (Döner-Eğilen-Yakınlaştıran)", "Planlama-Test-Zemin kamerası", "Pasif-Termal-Zoom"],
+      "answer": 1,
+      "explanation": "PTZ: Pan (yatay dönen), Tilt (dikey eğilen), Zoom (yakınlaştıran) özelliklerine sahip uzaktan kontrollü kameralardır."
+    },
+    {
+      "id": 71,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Güvenlik log kayıtları ne amaçla tutulur?",
+      "options": ["Maaş hesabı için", "Olayların kaydı, hesap verebilirlik ve delil amaçlı", "Personel takibi için", "Temizlik programı için"],
+      "answer": 1,
+      "explanation": "Log kayıtları olayların belgelenmesi, hesap verebilirlik, hukuki delil ve güvenlik analizi için tutulur."
+    },
+    {
+      "id": 72,
+      "topic": "koruma",
+      "difficulty": "zor",
+      "question": "Kritik altyapı güvenliğinde 'layered defense' (katmanlı savunma) prensibi ne ifade eder?",
+      "options": ["Tek bir güçlü bariyer", "Birden fazla güvenlik katmanının oluşturulması", "Gizli güvenlik", "Fiziksel engeller olmadan elektronik güvenlik"],
+      "answer": 1,
+      "explanation": "Katmanlı savunma, bir katman aşılsa dahi diğer katmanların koruma sağlayacağı çok katmanlı güvenlik anlayışıdır."
+    },
+    {
+      "id": 73,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "Güvenlik postuna gelen misafir nasıl karşılanır?",
+      "options": ["Görmezden gelinir", "Resmi ve nazik şekilde sorgulanarak kimlik kontrolü yapılır", "Direkt içeri alınır", "Uzaklaştırılır"],
+      "answer": 1,
+      "explanation": "Her gelen misafir nazik ama resmi bir şekilde karşılanır, kimlik kontrolü yapılır ve ilgili birime haber verilir."
+    },
+    {
+      "id": 74,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Panik alarm sistemi hangi amaçla kullanılır?",
+      "options": ["Yangın ihbarı için", "Güvenlik personelinin hızlı destek çağırması için", "Kapı kilitleme için", "Aydınlatma kontrolü için"],
+      "answer": 1,
+      "explanation": "Panik alarmı (panic button), tehlike anında gizlice güvenlik merkezi veya polisi uyarmak için kullanılır."
+    },
+    {
+      "id": 75,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Güvenlik açısından 'dead angle' (kör nokta) nedir?",
+      "options": ["Güvenli bölge", "Kamera veya gözetleme açısının dışında kalan alan", "Güvenlik merkezi", "Alarm sistemi"],
+      "answer": 1,
+      "explanation": "Kör nokta, güvenlik kameralarının veya güvenlik personelinin göremediği, izleyemediği alandır. Güvenlik açığı oluşturur."
+    },
+    {
+      "id": 76,
+      "topic": "koruma",
+      "difficulty": "zor",
+      "question": "Sosyal mühendislik saldırısı güvenlik açısından ne anlama gelir?",
+      "options": ["Bilgisayar hack saldırısı", "İnsanları manipüle ederek güvenlik sistemine sızma", "Fiziksel kaba kuvvet saldırısı", "Doğal afet"],
+      "answer": 1,
+      "explanation": "Sosyal mühendislik, teknik araçlar yerine insanları aldatarak, ikna ederek güvenlik engellerini aşmaya çalışmaktır."
+    },
+    {
+      "id": 77,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "Vardiya değişiminde ilk yapılacak şey nedir?",
+      "options": ["Hemen ayrılmak", "Görevden ayrılan ile ayrıntılı bilgi alışverişi yapmak", "Kahve içmek", "Yeni personeli kontrol etmek"],
+      "answer": 1,
+      "explanation": "Vardiya değişiminde devir teslim yapılır, olaylar, önemli bilgiler ve fiziksel unsurlar (anahtarlar vb.) tutanakla aktarılır."
+    },
+    {
+      "id": 78,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Dedektör kapıların hassasiyeti neden ayarlanır?",
+      "options": ["Pil tasarrufu için", "Farklı metal miktarlarına göre alarm vermesi için", "Ses seviyesi için", "Personel için"],
+      "answer": 1,
+      "explanation": "Dedektör kapıların hassasiyeti, silah gibi tehlikeli metalleri tespit ederken kemer tokası, para gibi masum metalleri geçirecek şekilde ayarlanır."
+    },
+    {
+      "id": 79,
+      "topic": "koruma",
+      "difficulty": "zor",
+      "question": "Erişim kontrolü sistemlerinde 'tailgating' nedir?",
+      "options": ["Araç takip sistemi", "Yetkili kişinin peşine takılarak güvenli alana izinsiz giriş", "Kapı kilitleme sistemi", "Güvenlik devriyesi"],
+      "answer": 1,
+      "explanation": "Tailgating, yetkili bir kişinin güvenli alana girişi sırasında kapıdan onun peşine takılarak izinsiz giriş yapma taktiğidir."
+    },
+    {
+      "id": 80,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Güvenlik görevlisi devriye yaparken not almasının amacı nedir?",
+      "options": ["İleride şikayet etmek için", "Anormallik ve olayların belgelenmesi için", "Amir denetiminden kaçınmak için", "Zaman geçirmek için"],
+      "answer": 1,
+      "explanation": "Devriye notları, gözlemlenen anormalliklerin ve olayların belgelenerek yönetime raporlanması ve hukuki kayıt için alınır."
+    },
+    {
+      "id": 81,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "Şüpheli bir paketle karşılaşıldığında ilk yapılacak işlem nedir?",
+      "options": ["Paketi açmak", "Pakete dokunmamak, bölgeyi tahliye etmek ve yetkilileri aramak", "Paketi başka bir yere taşımak", "Paketi atmak"],
+      "answer": 1,
+      "explanation": "Şüpheli paketlere dokunulmamalı, çevre tahliye edilmeli, polise ve bomba imha ekibine haber verilmelidir."
+    },
+    {
+      "id": 82,
+      "topic": "koruma",
+      "difficulty": "orta",
+      "question": "Gece devriyesinde karanlık bir alanda ışık kaynağı nasıl kullanılmalıdır?",
+      "options": ["Sürekli açık tutarak", "Karanlığa alışmak için kullanmamak", "İhtiyaç halinde ve kontrollü biçimde", "Sadece diğer personeli çağırmak için"],
+      "answer": 2,
+      "explanation": "Gece devriyesinde ışık, konumunuzu belli etmemek ve gözlerinizi karanlığa alıştırmak için kontrollü kullanılır."
+    },
+    {
+      "id": 83,
+      "topic": "iletisim",
+      "difficulty": "kolay",
+      "question": "Telsiz haberleşmede 'over' ifadesi ne anlama gelir?",
+      "options": ["Bitti, kapanıyorum", "Konuşmam bitti, seni bekliyorum", "Acil durum", "Anlamadım"],
+      "answer": 1,
+      "explanation": "'Over' telsiz haberleşmesinde 'konuşmam bitti, cevabını bekliyorum' anlamına gelir."
+    },
+    {
+      "id": 84,
+      "topic": "iletisim",
+      "difficulty": "orta",
+      "question": "Telsiz haberleşmesinde 'Roger' ne anlama gelir?",
+      "options": ["Anlamadım", "Mesajı aldım ve anladım", "Acil durum", "Tekrar et"],
+      "answer": 1,
+      "explanation": "'Roger' telsizde 'mesajınızı aldım ve anladım' anlamına gelir."
+    },
+    {
+      "id": 85,
+      "topic": "iletisim",
+      "difficulty": "zor",
+      "question": "Güvenlik alarmı sistemlerinde 'false alarm' (yanlış alarm) oranının yüksekliği ne gibi bir tehlike oluşturur?",
+      "options": ["Sistemin güçlenmesi", "Personelin alarm yorgunluğuyla gerçek alarmı görmezden gelmesi", "Maliyetin düşmesi", "Bakım ihtiyacının ortadan kalkması"],
+      "answer": 1,
+      "explanation": "Çok sık yanlış alarm, personelde 'alarm yorgunluğu' oluşturur ve gerçek tehdit anında tepki gecikmesine neden olabilir."
+    },
+    {
+      "id": 86,
+      "topic": "iletisim",
+      "difficulty": "kolay",
+      "question": "Acil durum iletişiminde önce kimle iletişime geçilir?",
+      "options": ["Gazetecilerle", "Direkt amirimiz ve 112/155 gibi acil hatlarla", "Ailemizle", "Sosyal medyada paylaşarak"],
+      "answer": 1,
+      "explanation": "Acil durumda önce amir bilgilendirilir, aynı anda 112 veya 155 aranır. Medya ve sosyal medya bildirimi kesinlikle yapılmamalıdır."
+    },
+    {
+      "id": 87,
+      "topic": "iletisim",
+      "difficulty": "orta",
+      "question": "Güvenlik sistemlerinde 'access log' (erişim kaydı) neden önemlidir?",
+      "options": ["Elektrik tüketimi için", "Yetkisiz erişimlerin tespiti ve delil sunulması için", "Temizlik programı için", "Personel yemek listesi için"],
+      "answer": 1,
+      "explanation": "Erişim kayıtları, yetkisiz girişlerin belirlenmesi, olay soruşturması ve hukuki delil olarak kritik öneme sahiptir."
+    },
+    {
+      "id": 88,
+      "topic": "psikoloji",
+      "difficulty": "kolay",
+      "question": "Kalabalık kontrolünde güvenlik personelinin beden dili nasıl olmalıdır?",
+      "options": ["Agresif ve tehditkar", "Sakin, güven veren ve kararlı", "Kayıtsız ve ilgisiz", "Korkutucu"],
+      "answer": 1,
+      "explanation": "Kalabalık kontrolünde güvenlik personelinin sakin, güven veren ve kararlı duruşu kitleyi yönetmeyi kolaylaştırır."
+    },
+    {
+      "id": 89,
+      "topic": "psikoloji",
+      "difficulty": "orta",
+      "question": "Panik ortamında kalabalığı yönetmek için en etkili yöntem nedir?",
+      "options": ["Bağırarak uyarmak", "Net, sakin ve yönlendirici komutlar vermek", "Kalabalığı yalnız bırakmak", "Silah çekmek"],
+      "answer": 1,
+      "explanation": "Panik ortamında net ve sakin talimatlar, kalabalığın organize hareket etmesini sağlar. Bağırmak paniği artırır."
+    },
+    {
+      "id": 90,
+      "topic": "psikoloji",
+      "difficulty": "orta",
+      "question": "Kriz müzakeresinde ilk adım nedir?",
+      "options": ["Hemen teslim olmayı talep etmek", "İletişim kurmak ve dinlemek", "Zor kullanmak", "Susmak"],
+      "answer": 1,
+      "explanation": "Kriz müzakeresinde iletişim kurmak ve aktif dinlemek güveni oluşturur ve çözüme zemin hazırlar."
+    },
+    {
+      "id": 91,
+      "topic": "psikoloji",
+      "difficulty": "zor",
+      "question": "Stokholm sendromu güvenlik açısından ne ifade eder?",
+      "options": ["Personelin iş stresine verdiği tepki", "Rehinenin rehin alana sempati geliştirmesi", "Yeni personelin adaptasyon süreci", "Alarm sistemi arızası"],
+      "answer": 1,
+      "explanation": "Stokholm sendromu, rehine durumundaki kişilerin rehin alana zamanla sempati veya bağlılık geliştirmesi olgusudur. Müzakereciler için bilinmesi önemlidir."
+    },
+    {
+      "id": 92,
+      "topic": "psikoloji",
+      "difficulty": "kolay",
+      "question": "Güvenlik personelinin tutarlı davranması neden önemlidir?",
+      "options": ["Önemsizdir", "Güvenilirlik oluşturur ve kargaşayı önler", "Zaman kaybettirir", "Sadece amirlere gösteriş içindir"],
+      "answer": 1,
+      "explanation": "Tutarlı davranış, hem iç personelin hem de dışarıdaki kişilerin güvenilirliğe duyduğu inancı pekiştirir."
+    },
+    {
+      "id": 93,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi gözaltına aldığı kişinin haklarını bildirmek zorunda mıdır?",
+      "options": ["Hayır, bu sadece polisin görevidir", "Evet, bilgilendirme zorunludur", "Sadece yabancı uyruklu kişiler için", "Sadece ağır suçlarda"],
+      "answer": 1,
+      "explanation": "5188 sayılı Kanun'a göre yakalama yapan güvenlik görevlisi, kişiyi yakalama sebebi ve hakları konusunda bilgilendirmekle yükümlüdür."
+    },
+    {
+      "id": 94,
+      "topic": "hukuk",
+      "difficulty": "zor",
+      "question": "Özel güvenlik kurumu kurulabilmesi için asgari sermaye miktarı (kuruluş aşamasında) ne kadardır?",
+      "options": ["50.000 TL", "100.000 TL", "500.000 TL", "Yönetmelikle belirlenir"],
+      "answer": 3,
+      "explanation": "Asgari sermaye miktarı yönetmelikle belirlenmekte olup zaman içinde güncellenmektedir. Güncel rakam için yönetmeliğe bakılmalıdır."
+    },
+    {
+      "id": 95,
+      "topic": "ilkyardim",
+      "difficulty": "zor",
+      "question": "Bilinç değerlendirmesinde kullanılan 'AVPU' skalası nedir?",
+      "options": ["Acil Vücut Pozisyonu Uygulaması", "Alert-Voice-Pain-Unresponsive (Uyanık-Sese yanıt-Ağrıya yanıt-Yanıtsız)", "Ağrı-Vücut-Pozisyon-Uyanıklık", "Acil Verisi Planlama Uygulaması"],
+      "answer": 1,
+      "explanation": "AVPU: A=Alert (uyanık), V=Voice (sese yanıt veriyor), P=Pain (ağrıya yanıt veriyor), U=Unresponsive (yanıtsız). Bilinç düzeyini hızlı değerlendirmede kullanılır."
+    },
+    {
+      "id": 96,
+      "topic": "yangin",
+      "difficulty": "zor",
+      "question": "Flashover nedir?",
+      "options": ["Yangının söndürülmesi", "Ortamdaki tüm yanıcı maddelerin eşzamanlı tutuşması", "Duman dedektörünün devreye girmesi", "Sprinkler sisteminin çalışması"],
+      "answer": 1,
+      "explanation": "Flashover, yangın sırasında oda sıcaklığının kritik eşiğe ulaşmasıyla ortamdaki tüm yanıcı maddelerin aynı anda tutuşmasıdır. Son derece tehlikelidir."
+    },
+    {
+      "id": 97,
+      "topic": "trafik",
+      "difficulty": "zor",
+      "question": "Araç takip mesafesi (güvenli takip mesafesi) formülü nedir?",
+      "options": ["Hız / 2", "3 saniye kuralı veya hız x 0.5", "Araç boyu x 2", "100 metre sabit mesafe"],
+      "answer": 1,
+      "explanation": "Güvenli takip mesafesi için 3 saniye kuralı uygulanır: önünüzdeki araç sabit bir noktayı geçtikten sonra sizin o noktaya en az 3 saniyede ulaşmanız gerekir."
+    },
+    {
+      "id": 98,
+      "topic": "silah",
+      "difficulty": "zor",
+      "question": "Namlu ağzı flaşı (muzzle flash) hangi durumda tehlike oluşturur?",
+      "options": ["Gündüz atışlarında", "Gece operasyonlarında konum tespitine neden olur", "Kapalı alanda", "Uzak mesafe atışlarında"],
+      "answer": 1,
+      "explanation": "Gece koşullarında namlu flaşı, atış yapan kişinin konumunu düşmana belli eder. Bu nedenle taktik ateşlemede önemli bir faktördür."
+    },
+    {
+      "id": 99,
+      "topic": "iletisim",
+      "difficulty": "zor",
+      "question": "IP tabanlı güvenlik kamera sistemlerinde 'bandwidth' (bant genişliği) neden önemlidir?",
+      "options": ["Kameranın renk kalitesi için", "Görüntü transferi ve depolama kapasitesi için", "Kameranın ağırlığı için", "Montaj kolaylığı için"],
+      "answer": 1,
+      "explanation": "Yüksek çözünürlüklü kamera görüntülerinin ağ üzerinden taşınması ve depolanması için yeterli bant genişliği şarttır."
+    },
+    {
+      "id": 100,
+      "topic": "psikoloji",
+      "difficulty": "zor",
+      "question": "Taktik empati güvenlik müzakerelerinde ne anlama gelir?",
+      "options": ["Şüpheli kişiyle arkadaş olmak", "Karşı tarafın duygularını anlayıp yansıtarak güven oluşturmak", "Teslim olmasını beklemek", "Güç kullanmak"],
+      "answer": 1,
+      "explanation": "Taktik empati, FBI müzakere tekniklerinde kullanılan; karşı tarafın duygularını tanıyarak, yargılamadan ifade ederek güven inşa etme yaklaşımıdır."
+    },
+    {
+      "id": 101,
+      "topic": "hukuk",
+      "difficulty": "kolay",
+      "question": "Özel güvenlik görevlisi tuttuğu olay raporunu nereye teslim eder?",
+      "options": ["Mahkemeye", "Bağlı olduğu güvenlik amiri ve işverene", "Savcılığa", "Medyaya"],
+      "answer": 1,
+      "explanation": "Olay raporları güvenlik amirine ve işverene teslim edilir. Ciddi suçlarda genel kolluğa da bildirim yapılır."
+    },
+    {
+      "id": 102,
+      "topic": "koruma",
+      "difficulty": "kolay",
+      "question": "Turnike (döner kapı) tipi erişim kontrolü hangi ortamlarda tercih edilir?",
+      "options": ["Hastaneler", "Yüksek yoğunluklu giriş çıkışın olduğu yerler (metro, fuar)", "Kütüphaneler", "Konutlar"],
+      "answer": 1,
+      "explanation": "Turnikeler, yüksek insan trafiğinin hızlı ve kontrollü şekilde geçişini sağlamak için metro, stadyum, fuar gibi mekânlarda kullanılır."
+    },
+    {
+      "id": 103,
+      "topic": "yangin",
+      "difficulty": "kolay",
+      "question": "Sprinkler sistemi yangın anında ne zaman devreye girer?",
+      "options": ["Duman dedektörü çalışınca", "Belirli bir sıcaklık eşiği aşılınca", "Manuel açıldığında", "Elektrik kesilince"],
+      "answer": 1,
+      "explanation": "Sprinklerler, başlık içindeki ısıya duyarlı eleman belirli bir sıcaklığa ulaştığında (genellikle 68-74°C) otomatik olarak açılır."
+    },
+    {
+      "id": 104,
+      "topic": "ilkyardim",
+      "difficulty": "kolay",
+      "question": "Kalp masajında göğüse yapılan baskının derinliği ne kadar olmalıdır?",
+      "options": ["1-2 cm", "3-4 cm", "5-6 cm", "7-8 cm"],
+      "answer": 2,
+      "explanation": "Erişkin kişilerde kalp masajında göğüs 5-6 cm bastırılmalı, her baskıdan sonra göğsün tam geri gelmesi beklenmelidir."
+    },
+    {
+      "id": 105,
+      "topic": "hukuk",
+      "difficulty": "orta",
+      "question": "Özel güvenlik görevlisi hangi hallerde grevcilere müdahale edebilir?",
+      "options": ["Hiçbir zaman müdahale edemez", "İşverenin talebiyle her zaman", "Grev katılımcıları yasadışı eylem yaparsa", "Grevin uzaması halinde"],
+      "answer": 2,
+      "explanation": "Yasal grevcilere müdahale edilemez; ancak grevciler yasadışı eylem (zarar verme, şiddet vb.) yaparsa müdahale hakkı doğar."
+    }
+  ]
+}
